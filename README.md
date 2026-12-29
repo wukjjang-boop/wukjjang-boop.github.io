@@ -33,4 +33,5 @@
 - `privacy.html` — 개인정보처리방침 및 이용·면책 안내
 - `robots.txt` / `sitemap.xml` — 검색엔진 수집 안내 (sitemap 13개 URL)
 - `googlea6a4a4419b789079.html` — Google Search Console 소유확인 파일
+- `downloads/safety-checklist-2027-1p.pdf` — 무료 1쪽 체크리스트 PDF (다운로드 시 한글 파일명 `2027_산업안전_필수점검_요약체크리스트_1p.pdf`)
 - `preview_desktop.png` — 공유(Open Graph) 대표 이미지

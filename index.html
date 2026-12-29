@@ -313,6 +313,9 @@ button{font-family:inherit}
 .btn-ghost{background:#fff;border-color:#cbd6e6;color:var(--navy-800)}
 .btn-ghost:hover{background:#f4f8fd;border-color:#9fb4d2}
 .btn:focus-visible{outline:2px solid var(--blue-500);outline-offset:2px}
+.btn-pdf{min-height:44px;padding:10px 16px;background:var(--navy-800);color:#fff;border:1px solid var(--navy-800);font-weight:800;box-shadow:inset 0 -3px 0 #f59e0b;white-space:nowrap}
+.btn-pdf svg{width:16px;height:16px;color:#fbbf24}
+.btn-pdf:hover{background:var(--navy-700);border-color:var(--navy-700);box-shadow:inset 0 -3px 0 #f59e0b}
 .action-status{margin:9px 0 0;font-size:12.5px;min-height:1.2em;color:var(--muted);line-height:1.5}
 .action-status.ok{color:#0a6b4a}
 .action-status.warn{color:#8a4b05}
@@ -410,6 +413,11 @@ button{font-family:inherit}
 .kit-card li::before{content:"✓";position:absolute;left:0;top:0;color:#1d9a6c;font-weight:800;font-size:12px}
 .btn-kit{margin-top:auto;background:var(--navy-800);color:#fff;width:100%}
 .btn-kit:hover{background:var(--navy-700)}
+.cta-free{margin:0 0 16px}
+.btn-pdf-free{min-height:44px;padding:11px 18px;border-radius:11px;background:#fbbf24;color:var(--navy-800);border:1px solid #f59e0b;font-size:13.5px;font-weight:800;box-shadow:0 6px 16px rgba(4,16,36,.25);white-space:nowrap}
+.btn-pdf-free svg{width:16px;height:16px}
+.btn-pdf-free:hover{background:#fcd34d;border-color:#f59e0b}
+.btn-pdf-free:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .cta-note{margin:14px 0 0;font-size:11.5px;color:rgba(210,228,255,.62);line-height:1.6}
 
 /* ---------- 법령 해설 미리보기 ---------- */
@@ -681,6 +689,10 @@ button{font-family:inherit}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="13" width="12" height="8"/><path d="M6 17H3a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-3"/></svg>
           인쇄 / PDF 저장
         </button>
+        <a class="btn btn-pdf" href="downloads/safety-checklist-2027-1p.pdf" download="2027_산업안전_필수점검_요약체크리스트_1p.pdf">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+          무료 1쪽 체크리스트 PDF
+        </a>
       </div>
       <p class="action-status" id="actionStatus" role="status" aria-live="polite"></p>
       <p class="foot-note">※ 본 진단은 공개 법령 기반 참고용 자가점검이며 법률 자문·공식 행정 판단이 아닙니다.</p>
@@ -771,6 +783,7 @@ button{font-family:inherit}
       <p class="cta-kicker">안전실무연구소 실무 키트</p>
       <h2 id="ctaTitle">체크리스트에 '미완료'가 남았다면, 서류로 바로 옮기세요.</h2>
       <p class="cta-sub">자가진단에서 확인한 의무를 실제 엑셀·서식으로 채울 수 있도록 두 가지 실무 키트를 준비했습니다. 두 키트 모두 크몽 프로필에서 확인할 수 있습니다.</p>
+      <p class="cta-free"><a class="btn btn-pdf-free" href="downloads/safety-checklist-2027-1p.pdf" download="2027_산업안전_필수점검_요약체크리스트_1p.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>먼저 무료 1쪽 체크리스트 PDF 받기</a></p>
       <div class="cta-grid">
         <article class="kit-card">
           <span class="kit-badge">1호 키트</span>
