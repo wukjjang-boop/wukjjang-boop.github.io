@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-WM6T7379"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GTM-WM6T7379');
+</script>
 <title>산업재해 사고조사 기법 총정리 (4M·Why-Why·근본원인 분석과 보고서 작성) | 안전실무연구소</title>
 <meta name="description" content="산업안전보건법 제56조(중대재해등의 원인조사, 제56조⑤ 현장 훼손 금지), 제56조의2(재해조사보고서), 시행규칙 제72조(산업재해 기록)·제73조(산업재해조사표 1개월 이내 제출)를 원문 기준으로 정리하고, 5-Why·4M·FTA·사건수목·RCA 기법을 비교했습니다.">
 <meta name="keywords" content="산업재해 사고조사, 사고조사 기법, 4M 분석, 5-Why, Why-Why, FTA 결함수, 사건수목 분석, 근본원인 분석, 산업안전보건법 제56조, 산업재해조사표, 시행규칙 제72조, 제73조, 안전실무연구소">
@@ -258,5 +267,35 @@
   </div>
 </footer>
 
+<!-- 커스텀 클릭 이벤트 추적 (Google tag GTM-WM6T7379) -->
+<script>
+(function () {
+  function track(name, params) {
+    if (typeof window.gtag === 'function') {
+      try { window.gtag('event', name, params || {}); } catch (e) {}
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var url = el.href || href;
+    if (href.indexOf('kmong.com') !== -1) {
+      var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      track('kmong_click', { link_url: url, link_text: text });
+    } else if (href.indexOf('safety-checklist-2027-1p.pdf') !== -1) {
+      track('pdf_download', { file_name: 'safety-checklist-2027-1p.pdf' });
+    } else if (el.classList && el.classList.contains('gp-card')) {
+      track('guide_open', { guide_url: url });
+    }
+  }, true);
+  document.addEventListener('DOMContentLoaded', function () {
+    var copyBtn = document.getElementById('copyBtn');
+    if (copyBtn) copyBtn.addEventListener('click', function () { track('result_copy', {}); });
+    var printBtn = document.getElementById('printBtn');
+    if (printBtn) printBtn.addEventListener('click', function () { track('result_print', {}); });
+  });
+})();
+</script>
 </body>
 </html>

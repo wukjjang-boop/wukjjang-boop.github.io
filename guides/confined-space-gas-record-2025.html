@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-WM6T7379"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GTM-WM6T7379');
+</script>
 <title>밀폐공간 산소·유해가스 측정 기록 3년 보존 기준 (2025.12.1 개정) | 안전실무연구소</title>
 <meta name="description" content="2025년 12월 1일 시행된 산업안전보건기준에 관한 규칙 개정(고용노동부령 제454호)으로 밀폐공간 산소·유해가스 농도 측정 결과를 기록해 3년간 보존해야 합니다. 제619조의2④ 기록 항목, 제623조② 감시인 119 신고, 제641조 숙지 확인 6개 항목을 정리했습니다.">
 <meta name="keywords" content="밀폐공간 가스농도 측정 기록, 3년 보존, 산업안전보건기준에 관한 규칙 제619조의2, 제623조, 제641조, 적정공기 기준, 안전실무연구소">
@@ -268,5 +277,35 @@
   </div>
 </footer>
 
+<!-- 커스텀 클릭 이벤트 추적 (Google tag GTM-WM6T7379) -->
+<script>
+(function () {
+  function track(name, params) {
+    if (typeof window.gtag === 'function') {
+      try { window.gtag('event', name, params || {}); } catch (e) {}
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var url = el.href || href;
+    if (href.indexOf('kmong.com') !== -1) {
+      var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      track('kmong_click', { link_url: url, link_text: text });
+    } else if (href.indexOf('safety-checklist-2027-1p.pdf') !== -1) {
+      track('pdf_download', { file_name: 'safety-checklist-2027-1p.pdf' });
+    } else if (el.classList && el.classList.contains('gp-card')) {
+      track('guide_open', { guide_url: url });
+    }
+  }, true);
+  document.addEventListener('DOMContentLoaded', function () {
+    var copyBtn = document.getElementById('copyBtn');
+    if (copyBtn) copyBtn.addEventListener('click', function () { track('result_copy', {}); });
+    var printBtn = document.getElementById('printBtn');
+    if (printBtn) printBtn.addEventListener('click', function () { track('result_print', {}); });
+  });
+})();
+</script>
 </body>
 </html>

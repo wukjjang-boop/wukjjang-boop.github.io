@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-WM6T7379"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GTM-WM6T7379');
+</script>
 <title>도급인·수급인 안전보건 의무와 합동점검 총정리 (산안법 §63·§64) | 안전실무연구소</title>
 <meta name="description" content="산업안전보건법 제63조(도급인의 안전조치 및 보건조치), 제64조(도급에 따른 산업재해 예방조치), 같은 법 시행규칙 제79조~제82조(협의체 매월 1회, 순회점검 2일/1주 1회, 합동 안전·보건점검 건설업·선박 및 보트 건조업 2개월 1회·그 외 분기 1회), 중대재해처벌법 제5조·시행령 제4조제9호를 원문 기준으로 정리했습니다.">
 <meta name="keywords" content="도급인 안전보건 의무, 산업안전보건법 제63조, 제64조, 안전보건협의체 매월 1회, 작업장 순회점검 2일에 1회, 합동 안전보건점검 분기 1회, 시행규칙 제79조, 제80조, 제82조, 안전보건총괄책임자, 중대재해처벌법 제5조, 시행령 제4조제9호, 안전실무연구소">
@@ -285,5 +294,35 @@
   </div>
 </footer>
 
+<!-- 커스텀 클릭 이벤트 추적 (Google tag GTM-WM6T7379) -->
+<script>
+(function () {
+  function track(name, params) {
+    if (typeof window.gtag === 'function') {
+      try { window.gtag('event', name, params || {}); } catch (e) {}
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var url = el.href || href;
+    if (href.indexOf('kmong.com') !== -1) {
+      var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      track('kmong_click', { link_url: url, link_text: text });
+    } else if (href.indexOf('safety-checklist-2027-1p.pdf') !== -1) {
+      track('pdf_download', { file_name: 'safety-checklist-2027-1p.pdf' });
+    } else if (el.classList && el.classList.contains('gp-card')) {
+      track('guide_open', { guide_url: url });
+    }
+  }, true);
+  document.addEventListener('DOMContentLoaded', function () {
+    var copyBtn = document.getElementById('copyBtn');
+    if (copyBtn) copyBtn.addEventListener('click', function () { track('result_copy', {}); });
+    var printBtn = document.getElementById('printBtn');
+    if (printBtn) printBtn.addEventListener('click', function () { track('result_print', {}); });
+  });
+})();
+</script>
 </body>
 </html>

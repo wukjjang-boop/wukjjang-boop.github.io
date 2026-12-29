@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-WM6T7379"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GTM-WM6T7379');
+</script>
 <title>중대재해 발생 시 조치 절차 총정리 (초동 대응·신고·보존·재발방지) | 안전실무연구소</title>
 <meta name="description" content="산업안전보건법 제54조·제56조와 같은 법 시행규칙 제67조·제72조·제73조, 중대재해처벌법 제2조·시행령 제4조 제8호를 원문 기준으로 정리했습니다. 즉시 작업중지·대피, 지체 없는 고용노동부 보고, 현장 보존, 산업재해조사표, 재발방지까지 순서대로 확인하세요.">
 <meta name="keywords" content="중대재해 발생 시 조치, 산업안전보건법 제54조, 시행규칙 제67조, 중대산업재해, 중대재해처벌법 제2조, 현장 보존, 산업재해조사표, 재발방지, 안전실무연구소">
@@ -272,5 +281,35 @@
   </div>
 </footer>
 
+<!-- 커스텀 클릭 이벤트 추적 (Google tag GTM-WM6T7379) -->
+<script>
+(function () {
+  function track(name, params) {
+    if (typeof window.gtag === 'function') {
+      try { window.gtag('event', name, params || {}); } catch (e) {}
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var url = el.href || href;
+    if (href.indexOf('kmong.com') !== -1) {
+      var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      track('kmong_click', { link_url: url, link_text: text });
+    } else if (href.indexOf('safety-checklist-2027-1p.pdf') !== -1) {
+      track('pdf_download', { file_name: 'safety-checklist-2027-1p.pdf' });
+    } else if (el.classList && el.classList.contains('gp-card')) {
+      track('guide_open', { guide_url: url });
+    }
+  }, true);
+  document.addEventListener('DOMContentLoaded', function () {
+    var copyBtn = document.getElementById('copyBtn');
+    if (copyBtn) copyBtn.addEventListener('click', function () { track('result_copy', {}); });
+    var printBtn = document.getElementById('printBtn');
+    if (printBtn) printBtn.addEventListener('click', function () { track('result_print', {}); });
+  });
+})();
+</script>
 </body>
 </html>

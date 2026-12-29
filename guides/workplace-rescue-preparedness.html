@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-WM6T7379"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GTM-WM6T7379');
+</script>
 <title>사업장 구조활동·응급대응 준비 기준 (밀폐공간·추락·감전 유형별 초동 체크) | 안전실무연구소</title>
 <meta name="description" content="산업안전보건기준에 관한 규칙 제623조(감시인 외부 배치·지체 없이 관할 소방관서 신고), 제625조(대피용 기구), 제639조~제643조(대피·긴급 구조훈련·숙지 확인·구출 시 호흡보호구), 제82조(구급용구)와 중대재해처벌법 시행령 제4조제8호를 원문 기준으로 정리했습니다. 밀폐공간·추락·감전 유형별 초동 체크를 담았습니다.">
 <meta name="keywords" content="사업장 구조활동, 응급대응, 밀폐공간 구조, 감시인 119 신고, 대피용 기구, 안전보건규칙 제623조, 제625조, 제640조, 제643조, 긴급 구조훈련, 중대재해처벌법 시행령 제4조제8호, 안전실무연구소">
@@ -246,5 +255,35 @@
   </div>
 </footer>
 
+<!-- 커스텀 클릭 이벤트 추적 (Google tag GTM-WM6T7379) -->
+<script>
+(function () {
+  function track(name, params) {
+    if (typeof window.gtag === 'function') {
+      try { window.gtag('event', name, params || {}); } catch (e) {}
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var url = el.href || href;
+    if (href.indexOf('kmong.com') !== -1) {
+      var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      track('kmong_click', { link_url: url, link_text: text });
+    } else if (href.indexOf('safety-checklist-2027-1p.pdf') !== -1) {
+      track('pdf_download', { file_name: 'safety-checklist-2027-1p.pdf' });
+    } else if (el.classList && el.classList.contains('gp-card')) {
+      track('guide_open', { guide_url: url });
+    }
+  }, true);
+  document.addEventListener('DOMContentLoaded', function () {
+    var copyBtn = document.getElementById('copyBtn');
+    if (copyBtn) copyBtn.addEventListener('click', function () { track('result_copy', {}); });
+    var printBtn = document.getElementById('printBtn');
+    if (printBtn) printBtn.addEventListener('click', function () { track('result_print', {}); });
+  });
+})();
+</script>
 </body>
 </html>
