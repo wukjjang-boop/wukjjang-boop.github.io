@@ -342,6 +342,37 @@ button{font-family:inherit}
 .btn-kit:hover{background:var(--navy-700)}
 .cta-note{margin:14px 0 0;font-size:11.5px;color:rgba(210,228,255,.62);line-height:1.6}
 
+/* ---------- 법령 해설 미리보기 ---------- */
+.guides-preview{max-width:1180px;margin:0 auto;padding:0 22px 24px;scroll-margin-top:78px}
+.gp-inner{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px 20px;box-shadow:var(--shadow)}
+.gp-kicker{margin:0 0 5px;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--blue-600)}
+.gp-inner > h2{margin:0;font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+.gp-lead{margin:5px 0 16px;font-size:13px;color:var(--muted);line-height:1.6}
+.gp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gp-card{display:flex;flex-direction:column;gap:7px;min-width:0;padding:15px 16px 12px;border:1px solid #e2e9f3;border-radius:14px;background:#fbfdff;color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+.gp-card:hover{border-color:#9db8e0;box-shadow:0 6px 18px rgba(15,23,42,.08);transform:translateY(-1px)}
+.gp-card:focus-visible{outline:2px solid var(--blue-500);outline-offset:2px}
+.gp-badge{align-self:flex-start;display:inline-flex;font-size:11px;font-weight:800;line-height:1.65;color:#1d4ed8;background:#eaf2ff;border:1px solid #d3e2fb;padding:2px 9px;border-radius:999px}
+.gp-card h3{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.01em;line-height:1.45;color:var(--navy-800)}
+.gp-hook{margin:0;flex:1;font-size:13px;line-height:1.62;color:#4a5a6e}
+.gp-hook b{color:var(--ink);font-weight:700}
+.gp-tags{display:flex;flex-wrap:wrap;gap:5px}
+.gp-tags span{font-size:11px;font-weight:600;line-height:1.65;color:#5b6b80;background:#eef3f9;border:1px solid #e1e8f2;border-radius:6px;padding:1px 7px}
+.gp-more{align-self:flex-end;font-size:12.5px;font-weight:800;color:var(--blue-600);white-space:nowrap}
+.gp-all{margin:16px 0 0;text-align:right}
+.gp-all a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 15px;border-radius:10px;border:1px solid #cbd6e6;background:#fff;color:var(--navy-800);font-size:13px;font-weight:800;text-decoration:none}
+.gp-all a:hover{background:#f4f8fd;border-color:#9fb4d2}
+@media (max-width:700px){
+  .guides-preview{padding:0 22px 20px;scroll-margin-top:70px}
+  .gp-inner{padding:18px 16px 14px}
+  .gp-inner > h2{font-size:18px}
+  .gp-grid{grid-template-columns:1fr;gap:10px}
+  .gp-card{padding:14px 14px 11px}
+  .gp-card h3{font-size:15px}
+  .gp-all{text-align:left}
+  .gp-all a{width:100%}
+}
+
 /* ---------- FAQ ---------- */
 .faq{max-width:1180px;margin:0 auto;padding:2px 22px 40px}
 .faq-inner{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
@@ -377,7 +408,7 @@ button{font-family:inherit}
 @media print{
   @page{size:A4;margin:12mm}
   body{background:#fff;font-size:12px}
-  .site-header,.hero,.inputs,.actions,.action-status,.ad-slot,.faq,.cta,.site-footer,.link-btn,.sr-status{display:none !important}
+  .site-header,.hero,.inputs,.actions,.action-status,.ad-slot,.guides-preview,.faq,.cta,.site-footer,.link-btn,.sr-status{display:none !important}
   .app{display:block;margin:0;padding:0;max-width:none}
   .results{gap:10px}
   .panel{box-shadow:none;border-color:#cbd5e1;border-radius:10px}
@@ -423,7 +454,7 @@ button{font-family:inherit}
       <li>입력값 서버 전송 없음</li>
       <li>체크리스트 진행률 저장</li>
     </ul>
-    <p class="hero-actions"><a class="hero-guides-link" href="guides/">법령 해설 8편 보기 <span aria-hidden="true">→</span></a></p>
+    <p class="hero-actions"><a class="hero-guides-link" href="#guides-preview">과태료·중처법·허가서 해설 8편 <span aria-hidden="true">↓</span></a></p>
   </div>
 </section>
 
@@ -667,6 +698,74 @@ button{font-family:inherit}
 
   </div>
 </main>
+
+<!-- ===================== 법령 해설 미리보기 ===================== -->
+<section class="guides-preview no-print" id="guides-preview" aria-labelledby="guidesPreviewTitle">
+  <div class="gp-inner">
+    <p class="gp-kicker">FIELD GUIDE · 법령 해설 8편</p>
+    <h2 id="guidesPreviewTitle">현장에서 바로 찾는 법령 해설</h2>
+    <p class="gp-lead">법령 해설 8편을 제목과 핵심 수치만 먼저 모았습니다. 카드를 누르면 조문 근거와 체크리스트가 있는 전문으로 이동합니다.</p>
+    <div class="gp-grid">
+      <a class="gp-card" href="guides/sapa-semiannual-inspection-checklist.html">
+        <span class="gp-badge">중대재해처벌법</span>
+        <h3>중대재해처벌법 반기점검 7항목 체크리스트 (5~49인 포함)</h3>
+        <p class="gp-hook"><b>반기 1회 이상</b> 점검·평가해야 할 7개 호를 조문 원문으로 정리했습니다. 5~49인 사업장 체크리스트와 위험성평가로 갈음되는 범위, 서면 5년 보관까지.</p>
+        <span class="gp-tags"><span>#반기점검</span><span>#7항목</span><span>#5년 보관</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="gp-card" href="guides/serious-accident-response-procedure.html">
+        <span class="gp-badge">재해 대응</span>
+        <h3>중대재해 발생 시 조치 절차 총정리 (초동 대응·신고·보존·재발방지)</h3>
+        <p class="gp-hook"><b>즉시 작업중지·대피 → 지체 없는 고용노동부 보고 → 현장 보존 → 1개월 이내 산업재해조사표</b> → 재발방지까지 시간 순서대로.</p>
+        <span class="gp-tags"><span>#초동 조치</span><span>#산안법 제54조</span><span>#재발방지</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="gp-card" href="guides/risk-assessment-penalty-2027.html">
+        <span class="gp-badge">위험성평가</span>
+        <h3>2027 위험성평가 과태료·3년 보존 총정리 (고시 제2026-73호)</h3>
+        <p class="gp-hook"><b>50인 이상 2027.1.1부터 미실시 최대 1,000만 원</b>, 50인 미만은 2028년. 위반 유형별 과태료와 3년 보존 기산일까지.</p>
+        <span class="gp-tags"><span>#과태료</span><span>#3년 보존</span><span>#고시 제2026-73호</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="gp-card" href="guides/fire-watch-hot-work-rules.html">
+        <span class="gp-badge">화기작업</span>
+        <h3>화기작업 화재감시자 배치 기준과 잔불 감시 체크리스트</h3>
+        <p class="gp-hook"><b>작업반경 11m 이내</b> 가연성물질 등 3가지 대상이면 화재감시자 배치. <b>잔불 30분</b>은 법정 의무가 아닌 KOSHA 권고임을 구분했습니다.</p>
+        <span class="gp-tags"><span>#화재감시자</span><span>#제241조의2</span><span>#잔불 감시</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="gp-card" href="guides/confined-space-gas-record-2025.html">
+        <span class="gp-badge">밀폐공간</span>
+        <h3>밀폐공간 산소·유해가스 측정 기록 3년 보존 기준 (2025.12.1 개정)</h3>
+        <p class="gp-hook">2025.12.1 개정으로 <b>가스농도 측정 결과 3년 보존</b>이 신설됐습니다. 측정자·일시·장소·결과 기록 항목과 감시인 119 신고 절차.</p>
+        <span class="gp-tags"><span>#가스농도 측정</span><span>#3년 보존</span><span>#119 신고</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="gp-card" href="guides/tbm-daily-log-guide.html">
+        <span class="gp-badge">TBM</span>
+        <h3>TBM 일지 작성법과 2025~2026 개정 필수 항목 (서명만 받는 TBM 탈출)</h3>
+        <p class="gp-hook"><b>서명만 받는 TBM 일지</b>는 상시평가 요건을 채우지 못합니다. 실시 일정·위험성 결정·개선대책·이행 결과까지 개정 조문별 필수 항목.</p>
+        <span class="gp-tags"><span>#TBM 일지</span><span>#상시평가</span><span>#작업 전 안전점검회의</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="gp-card" href="guides/accident-investigation-methods.html">
+        <span class="gp-badge">사고조사</span>
+        <h3>산업재해 사고조사 기법 총정리 (4M·Why-Why·근본원인 분석과 보고서 작성)</h3>
+        <p class="gp-hook"><b>현장 훼손 금지</b>, 시행규칙 제72조 기록, <b>1개월 이내 산업재해조사표</b>. 5-Why·4M·FTA·사건수목·RCA 기법 비교표까지.</p>
+        <span class="gp-tags"><span>#사고조사</span><span>#4M</span><span>#산업재해조사표</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="gp-card" href="guides/workplace-rescue-preparedness.html">
+        <span class="gp-badge">구조·응급</span>
+        <h3>사업장 구조활동·응급대응 준비 기준 (밀폐공간·추락·감전 유형별 초동 체크)</h3>
+        <p class="gp-hook">감시인 외부 배치·<b>119 신고</b>, 긴급 구조훈련 <b>6개월 1회</b>, 구출 시 공기호흡기. 밀폐공간·추락·감전 유형별 초동 체크.</p>
+        <span class="gp-tags"><span>#구조활동</span><span>#긴급 구조훈련</span><span>#비상대응</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <p class="gp-all"><a href="guides/">전체 목록 보기 (/guides/) <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
 
 <!-- ===================== FAQ ===================== -->
 <section class="faq" id="faq" aria-labelledby="faqTitle">
