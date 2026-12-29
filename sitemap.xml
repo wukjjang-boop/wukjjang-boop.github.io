@@ -7,6 +7,24 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://wukjjang-boop.github.io/guides/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wukjjang-boop.github.io/guides/risk-assessment-penalty-2027.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wukjjang-boop.github.io/guides/confined-space-gas-record-2025.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://wukjjang-boop.github.io/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>

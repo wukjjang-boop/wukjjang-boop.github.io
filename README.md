@@ -18,6 +18,10 @@
 ## 구성
 
 - `index.html` — 자가진단기 본체 (단일 파일, 외부 의존성 없음)
+- `guides/index.html` — 법령 해설 목록
+- `guides/risk-assessment-penalty-2027.html` — 2027 위험성평가 과태료·3년 보존 총정리
+- `guides/confined-space-gas-record-2025.html` — 밀폐공간 가스농도 측정 기록 3년 보존 기준
+- `guides/guides.css` — 법령 해설 공통 스타일
 - `privacy.html` — 개인정보처리방침 및 이용·면책 안내
 - `robots.txt` / `sitemap.xml` — 검색엔진 수집 안내
 - `preview_desktop.png` — 공유(Open Graph) 대표 이미지
