@@ -164,6 +164,76 @@ button{font-family:inherit}
 .hero-guides-link span{color:var(--blue-600);font-weight:800}
 .hero-guides-link:focus-visible{outline:2px solid #8fc0ff;outline-offset:3px}
 
+/* ---------- 처음 방문자 3단계 이용 가이드 스트립 (인라인) ---------- */
+.guide-strip{margin:24px 0 0;padding:16px 18px 18px;border-radius:16px;border:1px solid rgba(143,192,255,.28);background:rgba(255,255,255,.065)}
+.gs-head{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap}
+.gs-kicker{margin:0 0 3px;font-size:11px;font-weight:800;letter-spacing:.14em;color:#8fc0ff}
+.gs-title{margin:0;font-size:17px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1.35}
+.gs-title em{font-style:normal;color:#8fc0ff}
+.gs-start{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 16px;border:0;border-radius:11px;background:#fff;color:var(--navy-800);font-size:13.5px;font-weight:800;letter-spacing:-.01em;cursor:pointer;white-space:nowrap;box-shadow:0 6px 16px rgba(4,16,36,.25);transition:background .15s}
+.gs-start:hover{background:#eaf2ff}
+.gs-start span{color:var(--blue-600);font-weight:800}
+.gs-start:focus-visible,.gs-step:focus-visible{outline:2px solid #8fc0ff;outline-offset:3px}
+.gs-steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 0;padding:0}
+.gs-steps li{display:flex;min-width:0}
+.gs-step{display:flex;flex-direction:column;gap:3px;width:100%;min-height:44px;padding:11px 12px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.05);color:#dbe9ff;text-decoration:none;transition:background .15s,border-color .15s}
+.gs-step:hover{background:rgba(255,255,255,.11);border-color:rgba(143,192,255,.6)}
+.gs-num{align-self:flex-start;font-size:10.5px;font-weight:800;letter-spacing:.1em;color:#8fc0ff;line-height:1.5}
+.gs-step-title{font-size:14.5px;font-weight:800;color:#fff;letter-spacing:-.01em;line-height:1.4}
+.gs-step-desc{font-size:12px;color:#a9c0de;line-height:1.55}
+@media (max-width:700px){
+  .guide-strip{padding:14px}
+  .gs-title{font-size:16px}
+  .gs-start{width:100%}
+  .gs-steps{grid-template-columns:1fr;gap:8px}
+  .gs-step{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:10px;row-gap:1px;align-items:center;padding:10px 11px}
+  .gs-num{grid-row:1 / span 2;align-self:center;display:grid;place-items:center;height:32px;border-radius:9px;background:rgba(143,192,255,.16);letter-spacing:.03em}
+  .gs-step-title,.gs-step-desc{grid-column:2}
+}
+
+/* ---------- 3단계 가이드 투어 · 첫 방문 팁 바 · 강조 테두리 ---------- */
+.guide-tip{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%) translateY(16px);z-index:65;display:flex;align-items:center;gap:8px;width:calc(100% - 24px);max-width:540px;padding:7px 8px 7px 14px;border-radius:14px;background:rgba(11,37,69,.96);color:#fff;box-shadow:0 12px 34px rgba(11,37,69,.35);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+.guide-tip.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto}
+.guide-tip[hidden]{display:none}
+.gt-text{margin:0;flex:1;min-width:0;font-size:13px;font-weight:700;color:#dbe9ff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gt-cta{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:8px 12px;border:0;border-radius:10px;background:#fff;color:var(--navy-800);font-size:12.5px;font-weight:800;white-space:nowrap;cursor:pointer}
+.gt-cta:hover{background:#eaf2ff}
+.gt-close{flex:none;min-height:40px;padding:8px 9px;border:0;border-radius:10px;background:transparent;color:#b9cdea;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.gt-close:hover{background:rgba(255,255,255,.1);color:#fff}
+.gt-cta:focus-visible,.gt-close:focus-visible{outline:2px solid #8fc0ff;outline-offset:2px}
+.tour-card{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%) translateY(24px);width:calc(100% - 24px);max-width:620px;z-index:70;background:#fff;color:var(--ink);border:1px solid #cdd9e9;border-radius:16px;padding:13px 16px 12px;box-shadow:0 18px 50px rgba(8,24,48,.32);opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
+.tour-card.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto}
+.tour-card[hidden]{display:none}
+.tour-top{display:flex;align-items:center;gap:8px}
+.tour-badge{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;background:var(--navy-800);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.tour-overline{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--blue-600)}
+.tour-close{margin-left:auto;width:36px;height:36px;margin:-6px -6px -6px 0;border:0;border-radius:10px;background:transparent;color:#64748b;font-size:15px;line-height:1;cursor:pointer}
+.tour-close:hover{background:#f1f5f9;color:var(--ink)}
+.tour-title{margin:4px 0 0;font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--navy-800);line-height:1.35}
+.tour-body{margin:3px 0 0;font-size:13px;line-height:1.6;color:#4a5a6e}
+.tour-foot{display:flex;align-items:center;gap:10px;margin-top:11px}
+.tour-skip{border:0;background:none;padding:8px 4px;color:var(--muted);font-size:12.5px;font-weight:700;text-decoration:underline;text-underline-offset:2px;cursor:pointer;border-radius:6px}
+.tour-skip:hover{color:var(--ink)}
+.tour-dots{display:flex;gap:5px;margin:0 auto}
+.tour-dots i{width:7px;height:7px;border-radius:50%;background:#d7e1ee;transition:width .2s,background .2s}
+.tour-dots i.on{width:18px;border-radius:999px;background:var(--blue-600)}
+.tour-dots i.done{background:#8fb0e6}
+.tour-next{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:0;border-radius:11px;background:var(--navy-800);color:#fff;font-size:13.5px;font-weight:800;cursor:pointer;white-space:nowrap}
+.tour-next:hover{background:var(--navy-700)}
+.tour-next:focus-visible,.tour-close:focus-visible,.tour-skip:focus-visible{outline:2px solid var(--blue-500);outline-offset:2px}
+@media (max-width:480px){
+  .tour-card{padding:12px 14px 10px}
+  .tour-title{font-size:15px}
+  .tour-body{font-size:12.5px}
+}
+@media (max-width:359px){
+  .guide-tip{padding:6px 6px 6px 11px;gap:6px}
+  .gt-cta{padding:8px 9px;font-size:12px}
+}
+.tour-ring{outline:3px solid var(--blue-500);outline-offset:4px;box-shadow:0 0 0 4px rgba(37,99,235,.2);position:relative;z-index:4}
+#diagnostic,#result{scroll-margin-top:80px}
+@media (max-width:700px){#diagnostic,#result{scroll-margin-top:68px}}
+
 /* ---------- App layout ---------- */
 .app{position:relative;z-index:2;max-width:1180px;margin:-54px auto 0;padding:0 22px 48px;display:grid;grid-template-columns:356px minmax(0,1fr);gap:20px;align-items:start}
 @media (max-width:980px){.app{grid-template-columns:1fr;margin-top:-42px}}
@@ -408,7 +478,7 @@ button{font-family:inherit}
 @media print{
   @page{size:A4;margin:12mm}
   body{background:#fff;font-size:12px}
-  .site-header,.hero,.inputs,.actions,.action-status,.ad-slot,.guides-preview,.faq,.cta,.site-footer,.link-btn,.sr-status{display:none !important}
+  .site-header,.hero,.inputs,.actions,.action-status,.ad-slot,.guides-preview,.faq,.cta,.site-footer,.link-btn,.sr-status,.guide-strip,.guide-tip,.tour-card{display:none !important}
   .app{display:block;margin:0;padding:0;max-width:none}
   .results{gap:10px}
   .panel{box-shadow:none;border-color:#cbd5e1;border-radius:10px}
@@ -455,6 +525,40 @@ button{font-family:inherit}
       <li>체크리스트 진행률 저장</li>
     </ul>
     <p class="hero-actions"><a class="hero-guides-link" href="#guides-preview">과태료·중처법·허가서 해설 10편 <span aria-hidden="true">↓</span></a></p>
+
+    <!-- ===== 처음 방문자 인라인 3단계 이용 가이드 ===== -->
+    <section class="guide-strip no-print" aria-labelledby="guideStripTitle">
+      <div class="gs-head">
+        <div>
+          <p class="gs-kicker">FIRST VISIT · 3 STEP</p>
+          <p class="gs-title" id="guideStripTitle">처음 오셨나요? <em>1분 이용 가이드</em></p>
+        </div>
+        <button type="button" class="gs-start" id="startTourBtn">단계별 안내 시작 <span aria-hidden="true">→</span></button>
+      </div>
+      <ol class="gs-steps">
+        <li>
+          <a class="gs-step" href="#diagnostic">
+            <span class="gs-num">STEP 1</span>
+            <span class="gs-step-title">조건 5개 선택</span>
+            <span class="gs-step-desc">규모·업종·도급·고위험 작업만 탭 (서버 전송 없음)</span>
+          </a>
+        </li>
+        <li>
+          <a class="gs-step" href="#result">
+            <span class="gs-num">STEP 2</span>
+            <span class="gs-step-title">위험·누락 확인</span>
+            <span class="gs-step-desc">점수·TOP 3 위험·맞춤 체크리스트 즉시 생성</span>
+          </a>
+        </li>
+        <li>
+          <a class="gs-step" href="#guides-preview">
+            <span class="gs-num">STEP 3</span>
+            <span class="gs-step-title">해설·결과 저장</span>
+            <span class="gs-step-desc">법령 해설 10편 확인 + 복사·인쇄/PDF 저장</span>
+          </a>
+        </li>
+      </ol>
+    </section>
   </div>
 </section>
 
@@ -528,7 +632,7 @@ button{font-family:inherit}
   </aside>
 
   <!-- ===================== 결과 ===================== -->
-  <div class="results" id="results">
+  <div class="results" id="result">
 
     <div class="print-only print-head">
       <span>안전실무연구소 · 산업안전 의무·위험성평가 자가진단 결과</span>
@@ -832,6 +936,28 @@ button{font-family:inherit}
     <p class="footer-copy">© 2026 안전실무연구소. 본 페이지의 내용은 개정 법령에 따라 바뀔 수 있습니다. · <a href="guides/">법령 해설</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="#top">맨 위로</a></p>
   </div>
 </footer>
+
+<!-- ===== 첫 방문자 팁 바(1회) · 인터랙티브 3단계 가이드 투어 ===== -->
+<div class="guide-tip no-print" id="guideTip" role="region" aria-label="처음 방문자 안내" hidden>
+  <p class="gt-text">처음이신가요?</p>
+  <button type="button" class="gt-cta" id="guideTipStart">3단계 사용법 보기</button>
+  <button type="button" class="gt-close" id="guideTipClose" aria-label="안내 팁 닫기">닫기</button>
+</div>
+
+<div class="tour-card no-print" id="tourCard" role="dialog" aria-modal="false" aria-labelledby="tourTitle" aria-describedby="tourBody" hidden>
+  <div class="tour-top">
+    <span class="tour-badge" id="tourStepBadge">1 / 3</span>
+    <span class="tour-overline">단계별 이용 안내</span>
+    <button type="button" class="tour-close" id="tourClose" aria-label="가이드 닫기"><span aria-hidden="true">✕</span></button>
+  </div>
+  <p class="tour-title" id="tourTitle">사업장 조건 입력</p>
+  <p class="tour-body" id="tourBody">상시 근로자 수·업종·도급·고위험 작업·위험성평가 실시 여부, 5가지만 탭하세요. 입력값은 서버로 전송되지 않습니다.</p>
+  <div class="tour-foot">
+    <button type="button" class="tour-skip" id="tourSkip">건너뛰기</button>
+    <span class="tour-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <button type="button" class="tour-next" id="tourNext">다음 →</button>
+  </div>
+</div>
 
 <div class="sr-status" id="srStatus" role="status" aria-live="polite"></div>
 
@@ -1406,9 +1532,122 @@ button{font-family:inherit}
   $('#printBtn').addEventListener('click', doPrint);
 
   /* =========================================================
+     처음 방문자 3단계 이용 가이드 · 인터랙티브 투어
+     ========================================================= */
+  var GUIDE_TIP_KEY = 'sdiag.guideTipDismissed.v1';
+  var TOUR_STEPS = [
+    {
+      scroll: '#diagnostic', target: '.inputs',
+      badge: '1 / 3', title: '사업장 조건 입력',
+      body: '상시 근로자 수·업종·도급·고위험 작업·위험성평가 실시 여부, 5가지만 탭하세요. 입력값은 서버로 전송되지 않습니다.',
+      next: '다음 →'
+    },
+    {
+      scroll: '#result', target: '#resultCard',
+      badge: '2 / 3', title: '종합 리스크·체크리스트',
+      body: '선택하는 즉시 점수·핵심 누락 위험 TOP 3·맞춤 체크리스트가 갱신됩니다. 미완료 항목이 곧 보완할 의무입니다.',
+      next: '다음 →'
+    },
+    {
+      scroll: '#guides-preview', target: '.gp-inner',
+      badge: '3 / 3', title: '법령 해설 10편·인쇄/저장',
+      body: '조문 근거가 담긴 법령 해설 10편을 확인하고, 결과는 요약 복사나 인쇄·PDF 저장으로 남기세요.',
+      next: '진단 시작하기'
+    }
+  ];
+  var tourIdx = -1;
+  var tourRing = null;
+  var tourTrigger = null;
+
+  function guideTipDismissed() {
+    try { return window.localStorage.getItem(GUIDE_TIP_KEY) === '1'; } catch (e) { return true; }
+  }
+  function guideTipDismiss() {
+    try { window.localStorage.setItem(GUIDE_TIP_KEY, '1'); } catch (e) { /* 저장 불가 환경 무시 */ }
+    var tip = $('#guideTip');
+    if (tip && !tip.hidden) {
+      tip.classList.remove('show');
+      window.setTimeout(function () { if (!tip.classList.contains('show')) tip.hidden = true; }, 260);
+    }
+  }
+  function tourClearRing() {
+    if (tourRing) { tourRing.classList.remove('tour-ring'); tourRing = null; }
+  }
+  function tourRender() {
+    var s = TOUR_STEPS[tourIdx];
+    if (!s) return;
+    $('#tourStepBadge').textContent = s.badge;
+    $('#tourTitle').textContent = s.title;
+    $('#tourBody').textContent = s.body;
+    $('#tourNext').textContent = s.next;
+    $all('.tour-dots i').forEach(function (dot, i) {
+      dot.className = i === tourIdx ? 'on' : (i < tourIdx ? 'done' : '');
+    });
+    tourClearRing();
+    var t = $(s.target);
+    if (t) { t.classList.add('tour-ring'); tourRing = t; }
+    var sc = $(s.scroll);
+    if (sc && sc.scrollIntoView) {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      sc.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    }
+  }
+  function tourOpen(idx, trigger) {
+    tourTrigger = trigger || null;
+    tourIdx = idx;
+    guideTipDismiss();
+    var card = $('#tourCard');
+    card.hidden = false;
+    card.classList.remove('show');
+    void card.offsetWidth;
+    card.classList.add('show');
+    tourRender();
+    try { $('#tourNext').focus({ preventScroll: true }); } catch (e) { $('#tourNext').focus(); }
+  }
+  function tourClose(goDiagnostic) {
+    tourClearRing();
+    var card = $('#tourCard');
+    card.classList.remove('show');
+    card.hidden = true;
+    tourIdx = -1;
+    if (goDiagnostic) {
+      var sc = $('#diagnostic');
+      if (sc && sc.scrollIntoView) sc.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      setStatus('1번 상시 근로자 수부터 선택하면 결과가 바로 갱신됩니다.', '');
+    } else if (tourTrigger && document.contains(tourTrigger)) {
+      try { tourTrigger.focus({ preventScroll: true }); } catch (e) { /* 무시 */ }
+    }
+    tourTrigger = null;
+  }
+  function guideInit() {
+    var startBtn = $('#startTourBtn');
+    if (startBtn) startBtn.addEventListener('click', function () { tourOpen(0, startBtn); });
+    $('#tourNext').addEventListener('click', function () {
+      if (tourIdx < TOUR_STEPS.length - 1) { tourIdx += 1; tourRender(); }
+      else tourClose(true);
+    });
+    $('#tourSkip').addEventListener('click', function () { tourClose(false); });
+    $('#tourClose').addEventListener('click', function () { tourClose(false); });
+    document.addEventListener('keydown', function (e) {
+      if (tourIdx >= 0 && (e.key === 'Escape' || e.key === 'Esc')) tourClose(false);
+    });
+    $('#guideTipStart').addEventListener('click', function () { tourOpen(0, startBtn || null); });
+    $('#guideTipClose').addEventListener('click', guideTipDismiss);
+    var tip = $('#guideTip');
+    if (tip && !guideTipDismissed()) {
+      window.setTimeout(function () {
+        if (tourIdx >= 0) return;
+        tip.hidden = false;
+        window.setTimeout(function () { tip.classList.add('show'); }, 30);
+      }, 900);
+    }
+  }
+
+  /* =========================================================
      시작
      ========================================================= */
   render();
+  guideInit();
 })();
 </script>
 </body>
