@@ -54,7 +54,25 @@ a{color:var(--blue-600)}
 .header-nav a:hover{color:var(--blue-600)}
 .header-nav .nav-cta{padding:8px 14px;border-radius:10px;background:var(--navy-800);color:#fff}
 .header-nav .nav-cta:hover{background:var(--navy-700);color:#fff}
-@media (max-width:640px){.header-nav a:not(.nav-cta){display:none}.header-nav{gap:10px}}
+@media (max-width:640px){
+  .site-header .wrap{padding:0 16px}
+  .header-inner{height:58px;gap:8px}
+  .brand{gap:8px;min-width:0}
+  .brand-mark{width:32px;height:32px;border-radius:9px}
+  .brand-mark svg{width:19px;height:19px}
+  .brand-text strong{font-size:15px}
+  .brand-text small{font-size:10px}
+  .header-nav{gap:8px;flex:none}
+  .header-nav a:not(.nav-cta):not(.nav-guides){display:none}
+  .header-nav .nav-guides{display:inline-flex;align-items:center;font-size:13px;white-space:nowrap}
+  .header-nav .nav-cta{padding:7px 11px;font-size:13px;white-space:nowrap}
+}
+@media (max-width:359px){
+  .brand-text small{display:none}
+  .brand-text strong{font-size:14px}
+  .header-nav .nav-guides,.header-nav .nav-cta{font-size:12px}
+  .header-nav .nav-cta{padding:6px 9px}
+}
 
 /* ---------- Hero ---------- */
 .hero{
@@ -152,7 +170,7 @@ a{color:var(--blue-600)}
     </a>
     <nav class="header-nav" aria-label="주요 메뉴">
       <a href="index.html">자가진단 홈</a>
-      <a href="guides/">법령 해설</a>
+      <a href="guides/" class="nav-guides">법령 해설</a>
       <a href="index.html#faq">자주 묻는 질문</a>
       <a href="https://kmong.com/@안전실무연구소" class="nav-cta" target="_blank" rel="noopener noreferrer">실무 키트</a>
     </nav>

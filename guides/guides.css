@@ -34,7 +34,25 @@ a{color:var(--blue-600)}
 .header-nav .nav-cta{padding:8px 14px;border-radius:10px;background:var(--navy-800);color:#fff}
 .header-nav .nav-cta:hover{background:var(--navy-700);color:#fff}
 .header-nav .nav-cta[aria-current="page"]{border-bottom:0;padding-bottom:8px}
-@media (max-width:640px){.header-nav a:not(.nav-cta){display:none}.header-nav{gap:10px}}
+@media (max-width:640px){
+  .site-header .wrap{padding:0 16px}
+  .header-inner{height:58px;gap:8px}
+  .brand{gap:8px;min-width:0}
+  .brand-mark{width:32px;height:32px;border-radius:9px}
+  .brand-mark svg{width:19px;height:19px}
+  .brand-text strong{font-size:15px}
+  .brand-text small{font-size:10px}
+  .header-nav{gap:8px;flex:none}
+  .header-nav a:not(.nav-cta):not(.nav-guides){display:none}
+  .header-nav .nav-guides{display:inline-flex;align-items:center;font-size:13px;white-space:nowrap}
+  .header-nav .nav-cta{padding:7px 11px;font-size:13px;white-space:nowrap}
+}
+@media (max-width:359px){
+  .brand-text small{display:none}
+  .brand-text strong{font-size:14px}
+  .header-nav .nav-guides,.header-nav .nav-cta{font-size:12px}
+  .header-nav .nav-cta{padding:6px 9px}
+}
 
 /* ---------- Hero ---------- */
 .hero{

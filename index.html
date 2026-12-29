@@ -117,7 +117,25 @@ button{font-family:inherit}
 .header-nav a:hover{color:var(--blue-600)}
 .header-nav .nav-cta{padding:8px 14px;border-radius:10px;background:var(--navy-800);color:#fff}
 .header-nav .nav-cta:hover{background:var(--navy-700);color:#fff}
-@media (max-width:640px){.header-nav a:not(.nav-cta){display:none}.header-nav{gap:10px}}
+@media (max-width:640px){
+  .site-header .wrap{padding:0 16px}
+  .header-inner{height:58px;gap:8px}
+  .brand{gap:8px;min-width:0}
+  .brand-mark{width:32px;height:32px;border-radius:9px}
+  .brand-mark svg{width:19px;height:19px}
+  .brand-text strong{font-size:15px}
+  .brand-text small{font-size:10px}
+  .header-nav{gap:8px;flex:none}
+  .header-nav a:not(.nav-cta):not(.nav-guides){display:none}
+  .header-nav .nav-guides{display:inline-flex;align-items:center;font-size:13px;white-space:nowrap}
+  .header-nav .nav-cta{padding:7px 11px;font-size:13px;white-space:nowrap}
+}
+@media (max-width:359px){
+  .brand-text small{display:none}
+  .brand-text strong{font-size:14px}
+  .header-nav .nav-guides,.header-nav .nav-cta{font-size:12px}
+  .header-nav .nav-cta{padding:6px 9px}
+}
 
 /* ---------- Hero ---------- */
 .hero{
@@ -140,6 +158,11 @@ button{font-family:inherit}
 .hero-points{list-style:none;display:flex;flex-wrap:wrap;gap:8px 10px;margin:24px 0 0;padding:0}
 .hero-points li{display:flex;align-items:center;gap:7px;font-size:13px;color:#dbe9ff;padding:6px 12px;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}
 .hero-points li::before{content:"✓";color:#6ee7a8;font-weight:800;font-size:12px}
+.hero-actions{margin:22px 0 0}
+.hero-guides-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 18px;border-radius:12px;background:#fff;color:var(--navy-800);font-size:14.5px;font-weight:800;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px rgba(4,16,36,.28);transition:background .15s,transform .15s}
+.hero-guides-link:hover{background:#eaf2ff;color:var(--navy-800)}
+.hero-guides-link span{color:var(--blue-600);font-weight:800}
+.hero-guides-link:focus-visible{outline:2px solid #8fc0ff;outline-offset:3px}
 
 /* ---------- App layout ---------- */
 .app{position:relative;z-index:2;max-width:1180px;margin:-54px auto 0;padding:0 22px 48px;display:grid;grid-template-columns:356px minmax(0,1fr);gap:20px;align-items:start}
@@ -382,7 +405,7 @@ button{font-family:inherit}
     </a>
     <nav class="header-nav" aria-label="주요 메뉴">
       <a href="#diagnostic">자가진단</a>
-      <a href="guides/">법령 해설</a>
+      <a href="guides/" class="nav-guides">법령 해설</a>
       <a href="#faq">자주 묻는 질문</a>
       <a href="#cta" class="nav-cta">실무 키트</a>
     </nav>
@@ -400,6 +423,7 @@ button{font-family:inherit}
       <li>입력값 서버 전송 없음</li>
       <li>체크리스트 진행률 저장</li>
     </ul>
+    <p class="hero-actions"><a class="hero-guides-link" href="guides/">법령 해설 8편 보기 <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
