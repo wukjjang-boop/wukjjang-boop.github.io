@@ -82,7 +82,7 @@
         {
           "@type": "Question",
           "name": "고시 제2026-73호(2026.11.4. 전부개정)에서 새로 챙길 점은 무엇인가요?",
-          "acceptedAnswer": { "@type": "Answer", "text": "도급인·수급인 공동·검토(제5조), 아차사고를 포함한 유해·위험요인 발굴, 자체 허용수준 설정, 결과 공유 7가지(제11조), 실시규정 6대 필수항목(제19조), 3년 보존 기산일 명확화(제21조) 등이 핵심입니다." }
+          "acceptedAnswer": { "@type": "Answer", "text": "도급인·수급인 공동·검토(제5조), 아차사고를 포함한 유해·위험요인 발굴, 자체 허용수준 설정, 결과 공유 7가지(제17조), 실시규정 6대 필수항목(제19조), 3년 보존 기산일 명확화(제21조) 등이 핵심입니다." }
         }
       ]
     }
@@ -164,6 +164,7 @@ button{font-family:inherit}
 .hero h1 span{color:#8fc0ff}
 .hero-lead{margin:18px 0 0;font-size:clamp(15px,1.6vw,17px);color:rgba(226,238,255,.86);max-width:720px;line-height:1.72}
 .hero-lead strong{color:#fff;font-weight:700}
+.lead-mobile{display:none}
 .hero-points{list-style:none;display:flex;flex-wrap:wrap;gap:8px 10px;margin:24px 0 0;padding:0}
 .hero-points li{display:flex;align-items:center;gap:7px;font-size:13px;color:#dbe9ff;padding:6px 12px;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}
 .hero-points li::before{content:"✓";color:#6ee7a8;font-weight:800;font-size:12px}
@@ -191,13 +192,27 @@ button{font-family:inherit}
 .gs-step-title{font-size:14.5px;font-weight:800;color:#fff;letter-spacing:-.01em;line-height:1.4}
 .gs-step-desc{font-size:12px;color:#a9c0de;line-height:1.55}
 @media (max-width:700px){
-  .guide-strip{padding:14px}
-  .gs-title{font-size:16px}
-  .gs-start{width:100%}
-  .gs-steps{grid-template-columns:1fr;gap:8px}
-  .gs-step{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:10px;row-gap:1px;align-items:center;padding:10px 11px}
-  .gs-num{grid-row:1 / span 2;align-self:center;display:grid;place-items:center;height:32px;border-radius:9px;background:rgba(143,192,255,.16);letter-spacing:.03em}
-  .gs-step-title,.gs-step-desc{grid-column:2}
+  /* 모바일 첫 화면 히어로 압축 — 입력 시작(조건 선택)이 첫 화면 안에 보이도록 */
+  .hero{padding:24px 0 64px}
+  .hero-badge{margin:0 0 10px;padding:5px 11px;font-size:11.5px}
+  .hero h1{font-size:28px}
+  .hero-lead{margin:10px 0 0;font-size:14.5px;line-height:1.6}
+  .lead-desktop{display:none}
+  .lead-mobile{display:inline}
+  .hero-points{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:12px 0 0;padding:0 0 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .hero-points::-webkit-scrollbar{display:none}
+  .hero-points li{flex:none;white-space:nowrap;font-size:12px;padding:5px 10px}
+  .hero-actions{margin:12px 0 0}
+  .hero-guides-link{padding:9px 15px;font-size:13.5px}
+  .guide-strip{margin:12px 0 0;padding:11px 12px 12px;border-radius:14px}
+  .gs-kicker{display:none}
+  .gs-title{font-size:14.5px}
+  .gs-title-pre{display:none}
+  .gs-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:9px 0 0}
+  .gs-step{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:0;padding:8px 8px 9px;border-radius:10px}
+  .gs-num{align-self:flex-start;display:inline-flex;align-items:center;height:20px;padding:0 6px;border-radius:6px;background:rgba(143,192,255,.16);font-size:9px;letter-spacing:.02em}
+  .gs-step-title{font-size:12px;line-height:1.3;letter-spacing:-.02em}
+  .gs-step-desc{display:none}
 }
 
 /* ---------- 3단계 가이드 투어 · 첫 방문 팁 바 · 강조 테두리 ---------- */
@@ -252,6 +267,7 @@ button{font-family:inherit}
 .inputs{padding:20px 20px 18px}
 .inputs-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:2px}
 .inputs-head h2{margin:0;font-size:16px;font-weight:800;letter-spacing:-.01em}
+.restore-note{margin:8px 0 0;padding:7px 10px;border-radius:8px;background:#eef6ff;border:1px solid #cfe0f5;font-size:11.5px;color:#35526f;line-height:1.5}
 .link-btn{border:0;background:none;padding:4px 6px;color:var(--muted);font-size:12.5px;cursor:pointer;border-radius:6px;text-decoration:underline;text-underline-offset:2px}
 .link-btn:hover{color:var(--blue-600)}
 .q{margin-top:18px;padding-top:16px;border-top:1px dashed #dbe3ee}
@@ -586,12 +602,12 @@ button{font-family:inherit}
   <div class="wrap hero-inner">
     <p class="hero-badge"><span class="dot" aria-hidden="true"></span>무료 자가진단 · 고용노동부고시 제2026-73호 반영</p>
     <h1>산업안전 의무·위험성평가<br><span>자가진단기</span></h1>
-    <p class="hero-lead">상시 근로자 수·업종·도급·고위험 작업·위험성평가 실시 여부, <strong>5가지만 선택</strong>하면 우리 사업장의 핵심 의무와 필요 서류, 고위험 작업 필수 조치를 1분 안에 정리해 드립니다.</p>
+    <p class="hero-lead"><span class="lead-desktop">상시 근로자 수·업종·도급·고위험 작업·위험성평가 실시 여부, <strong>5가지만 선택</strong>하면 우리 사업장의 핵심 의무와 필요 서류, 고위험 작업 필수 조치를 1분 안에 정리해 드립니다.</span><span class="lead-mobile"><strong>5가지만 선택</strong>하면 핵심 의무와 필요 서류를 1분 안에 정리합니다.</span></p>
     <ul class="hero-points">
       <li>산안법 제36조 · 고시 제2026-73호 · 중처법 시행령 제4·5조 기준</li>
       <li>조문 근거 함께 표시</li>
       <li>입력값 서버 전송 없음</li>
-      <li>체크리스트 진행률 저장</li>
+      <li>입력값·체크 자동 저장</li>
     </ul>
     <p class="hero-actions"><a class="hero-guides-link" href="#guides-preview">과태료·중처법·허가서 해설 10편 <span aria-hidden="true">↓</span></a></p>
 
@@ -600,7 +616,7 @@ button{font-family:inherit}
       <div class="gs-head">
         <div>
           <p class="gs-kicker">FIRST VISIT · 3 STEP</p>
-          <p class="gs-title" id="guideStripTitle">처음 오셨나요? <em>1분 이용 가이드</em></p>
+          <p class="gs-title" id="guideStripTitle"><span class="gs-title-pre">처음 오셨나요? </span><em>1분 이용 가이드</em></p>
         </div>
         <button type="button" class="gs-start" id="startTourBtn">단계별 안내 시작 <span aria-hidden="true">→</span></button>
       </div>
@@ -647,6 +663,7 @@ button{font-family:inherit}
       <h2>사업장 정보 입력</h2>
       <button type="button" class="link-btn" id="resetInputs">입력 초기화</button>
     </div>
+    <p class="restore-note" id="restoreNote" hidden>지난번에 선택한 조건을 불러왔습니다 · 처음부터 다시 하려면 <b>입력 초기화</b></p>
 
     <div class="q q-first" role="radiogroup" aria-labelledby="q1">
       <p class="q-title" id="q1"><span class="q-num">1</span><span>상시 근로자 수</span></p>
@@ -704,7 +721,7 @@ button{font-family:inherit}
 
     <p class="input-note">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-      <span>입력 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다. 어떤 개인정보도 수집하지 않습니다.</span>
+      <span>입력 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다. 선택값과 체크 표시는 이 브라우저에만 저장되어 다음 방문 때 이어집니다. 어떤 개인정보도 수집하지 않습니다.</span>
     </p>
 
     <!-- 모바일(≤980px 1열 배치) 결과 바로 보기 버튼 — 조건 변경 시 점수·등급 실시간 갱신 -->
@@ -837,7 +854,7 @@ button{font-family:inherit}
         <li data-date="2026-11-04">
           <div class="tl-head"><span class="tl-date">2026. 11. 04</span><span class="tl-state"></span></div>
           <p class="tl-title">고용노동부고시 제2026-73호 전부개정 시행</p>
-          <p class="tl-desc">도급인·수급인 공동·검토(제5조), 아차사고를 포함한 유해·위험요인 발굴, 결과 공유 7가지(제11조), 실시규정 6대 항목(제19조), 3년 보존 기산일 명확화(제21조).</p>
+          <p class="tl-desc">도급인·수급인 공동·검토(제5조), 아차사고를 포함한 유해·위험요인 발굴, 결과 공유 7가지(제17조), 실시규정 6대 항목(제19조), 3년 보존 기산일 명확화(제21조).</p>
         </li>
         <li data-date="2027-01-01" data-target="50+">
           <div class="tl-head"><span class="tl-date">2027. 01. 01</span><span class="tl-state"></span></div>
@@ -1012,7 +1029,7 @@ button{font-family:inherit}
 
     <details>
       <summary>고시 제2026-73호(2026.11.4. 전부개정)에서 새로 챙길 점은 무엇인가요?</summary>
-      <p>도급인·수급인 공동·검토(제5조), 아차사고를 포함한 유해·위험요인 발굴, 자체 허용수준 설정, 결과 공유 7가지(제11조), 실시규정 6대 필수항목(제19조), 3년 보존 기산일 명확화(제21조) 등이 핵심입니다. 자세한 내용은 위 타임라인과 체크리스트를 확인해 주세요.</p>
+      <p>도급인·수급인 공동·검토(제5조), 아차사고를 포함한 유해·위험요인 발굴, 자체 허용수준 설정, 결과 공유 7가지(제17조), 실시규정 6대 필수항목(제19조), 3년 보존 기산일 명확화(제21조) 등이 핵심입니다. 자세한 내용은 위 타임라인과 체크리스트를 확인해 주세요.</p>
     </details>
   </div>
 </section>
@@ -1073,6 +1090,7 @@ button{font-family:inherit}
      상수 · 데이터
      ========================================================= */
   var STORE_KEY = 'sdiag.checks.v1';
+  var INPUT_KEY = 'sdiag.inputs.v1';
 
   var SIZE_LABEL = { under5: '5인 미만', mid: '5~49인', over50: '50인 이상' };
   var IND_LABEL = { mfg: '제조업', constr: '건설·설비공사', facility: '시설관리·창고·기타' };
@@ -1105,13 +1123,13 @@ button{font-family:inherit}
   var CORE_ITEMS = [
     { id: 'ra-exec', cat: '위험성평가', title: '위험성평가 실시 및 기록·보존(3년)', desc: '정기·수시 위험성평가를 실시하고, 실시 일시·내용·결과·개선 조치를 기록해 3년간 보존합니다.', ref: '산안법 제36조 · 고시 제2026-73호' },
     { id: 'ra-participate', cat: '위험성평가', title: '근로자 참여·근로자대표 참여', desc: '순회점검·면담·설문 등으로 근로자 의견을 듣고, 근로자대표 참여 내용을 기록합니다.', ref: '산안법 제36조 · 고시 제6·7조' },
-    { id: 'ra-share', cat: '위험성평가', title: '평가 결과 공유(게시·문서)', desc: '평가 결과와 개선대책을 근로자에게 공유하고, 게시문·문서 등 증빙을 남깁니다.', ref: '산안법 제36조 · 고시 제11조' },
+    { id: 'ra-share', cat: '위험성평가', title: '평가 결과 공유(게시·문서)', desc: '평가 결과와 개선대책을 근로자에게 공유하고, 게시문·문서 등 증빙을 남깁니다.', ref: '산안법 제36조 · 고시 제17조' },
     { id: 'ra-rule', cat: '위험성평가', title: '위험성평가 실시규정 마련', desc: '고시 제19조의 6대 필수항목을 담은 실시규정을 사업장 규정으로 마련합니다.', ref: '고시 제2026-73호 제19조' },
     { id: 'ra-improve', cat: '위험성평가', title: '개선대책 이행 관리대장', desc: '발굴된 유해·위험요인의 개선대책·담당자·완료일을 기록하고 이행 여부를 확인합니다.', ref: '고시 제2026-73호 제10·12조' }
   ];
 
   var OSA_HALF = { id: 'osa-half', cat: '중처법', title: '중처법 반기 점검 7항목', desc: '유해·위험요인 개선, 관리감독자 권한·예산·평가, 종사자 의견, 비상대응 매뉴얼, 도급 평가, 법령 이행·교육 실시를 반기 1회 이상 점검합니다.', ref: '중처법 시행령 제4조·제5조②' };
-  var OSA_CONTRACT = { id: 'osa-contract', cat: '중처법', title: '도급 전 수급인 역량 평가·반기 도급 점검', desc: '수급인의 재해예방 능력·기술 평가기준을 마련하고, 도급 이행 상황을 반기 1회 이상 점검합니다.', ref: '중처법 시행령 제4조 9호·제5조②' };
+  var OSA_CONTRACT = { id: 'osa-contract', cat: '중처법', title: '도급 전 수급인 역량 평가·반기 도급 점검', desc: '수급인의 재해예방 능력·기술 평가기준을 마련하고, 도급 이행 상황을 반기 1회 이상 점검합니다.', ref: '중처법 시행령 제4조 제9호' };
   var CONTRACT_REVIEW = { id: 'contract-review', cat: '도급', title: '수급인 위험성평가 검토·개선 확인', desc: '도급인은 수급인의 위험성평가 결과를 검토하고 개선대책 이행을 확인·기록합니다.', ref: '고시 제2026-73호 제5조' };
 
   var HR_ITEMS = {
@@ -1122,7 +1140,7 @@ button{font-family:inherit}
     confined: [
       { id: 'cs-program', cat: '고위험 작업', title: '밀폐공간 작업 프로그램 수립·게시', desc: '밀폐공간 위치·유해요인·확인절차·교육을 담은 프로그램을 수립하고, 작업 전 확인사항을 출입구에 게시합니다.', ref: '안전보건규칙 제619조' },
       { id: 'cs-gas', cat: '고위험 작업', title: '가스 농도 측정·기록 3년 보존', desc: '작업 전 적정공기(산소 18~23.5%, CO2 1.5% 미만, CO 30ppm 미만, H2S 10ppm 미만)를 측정·기록하고 3년간 보존합니다.', ref: '안전보건규칙 제618조·제619조의2' },
-      { id: 'cs-watch', cat: '고위험 작업', title: '감시인 배치·119 신고체계', desc: '밀폐공간 외부에 감시인을 배치하고, 이상 시 관할 소방관서(119) 신고 후 사업주·관리감독자에게 알립니다.', ref: '안전보건규칙 제623조②·제641조' }
+      { id: 'cs-watch', cat: '고위험 작업', title: '감시인 배치·119 신고체계', desc: '밀폐공간 외부에 감시인을 배치하고, 이상 시 관할 소방관서(119) 신고 후 사업주·관리감독자에게 알립니다.', ref: '안전보건규칙 제623조②' }
     ],
     height: [
       { id: 'fall-guard', cat: '고위험 작업', title: '2m 이상 추락 방지 조치', desc: '작업발판·추락방호망을 설치하고, 곤란한 경우 안전대 착용 등 추락 방지 조치를 합니다. 이동식 사다리는 제42조④ 기준을 지킵니다.', ref: '안전보건규칙 제42조' }
@@ -1245,6 +1263,48 @@ button{font-family:inherit}
   }
   function saveChecks() {
     try { window.localStorage.setItem(STORE_KEY, JSON.stringify(savedChecks)); } catch (e) { /* 저장 불가 환경 무시 */ }
+  }
+
+  /* 입력값 5개(+건설업 공사금액) 자동 저장·복원 (sdiag.inputs.v1) */
+  function loadInputs() {
+    try {
+      var raw = window.localStorage.getItem(INPUT_KEY);
+      if (!raw) return null;
+      var obj = JSON.parse(raw);
+      if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return null;
+      var v = {
+        size: ['under5', 'mid', 'over50'].indexOf(obj.size) !== -1 ? obj.size : 'mid',
+        industry: ['mfg', 'constr', 'facility'].indexOf(obj.industry) !== -1 ? obj.industry : 'mfg',
+        constrAmt: ['under50', 'over50'].indexOf(obj.constrAmt) !== -1 ? obj.constrAmt : 'under50',
+        contract: ['yes', 'no'].indexOf(obj.contract) !== -1 ? obj.contract : 'no',
+        ra: ['done', 'none'].indexOf(obj.ra) !== -1 ? obj.ra : 'none',
+        high: {}
+      };
+      if (obj.high && typeof obj.high === 'object') {
+        HIGH_ORDER.forEach(function (k) { if (obj.high[k] === true) v.high[k] = true; });
+      }
+      return v;
+    } catch (e) { return null; }
+  }
+  function saveInputs() {
+    try {
+      window.localStorage.setItem(INPUT_KEY, JSON.stringify({
+        size: state.size, industry: state.industry, constrAmt: state.constrAmt,
+        contract: state.contract, ra: state.ra, high: state.high
+      }));
+    } catch (e) { /* 저장 불가 환경 무시 */ }
+  }
+  function applyInputs(v) {
+    var setRadio = function (name, val) {
+      var el = $('input[name="' + name + '"][value="' + val + '"]');
+      if (el) el.checked = true;
+    };
+    setRadio('size', v.size);
+    setRadio('industry', v.industry);
+    setRadio('constrAmt', v.constrAmt);
+    setRadio('contract', v.contract);
+    setRadio('ra', v.ra);
+    $all('input[name="high"]').forEach(function (el) { el.checked = !!v.high[el.value]; });
   }
 
   /* =========================================================
@@ -1625,6 +1685,7 @@ button{font-family:inherit}
     if (!t || !t.name) return;
     if (t.name === 'size' || t.name === 'industry' || t.name === 'constrAmt' || t.name === 'contract' || t.name === 'ra' || t.name === 'high') {
       render();
+      saveInputs();
     }
   });
 
@@ -1640,6 +1701,9 @@ button{font-family:inherit}
     setRadio('ra', 'none');
     $all('input[name="high"]').forEach(function (el) { el.checked = false; });
     render();
+    saveInputs();
+    var note = $('#restoreNote');
+    if (note) note.hidden = true;
     setStatus('입력값을 기본값(5~49인·제조업·도급 없음·위험성평가 미실시)으로 되돌렸습니다.', '');
   });
 
@@ -1834,7 +1898,15 @@ button{font-family:inherit}
   /* =========================================================
      시작
      ========================================================= */
+  var restoredInputs = loadInputs();
+  if (restoredInputs) applyInputs(restoredInputs);
   render();
+  if (restoredInputs) {
+    var restoreNote = $('#restoreNote');
+    if (restoreNote) restoreNote.hidden = false;
+  } else {
+    saveInputs(); /* 첫 방문: 기본값을 저장(기존에 저장된 값이 있으면 덮어쓰지 않음) */
+  }
   guideInit();
   guideFilterInit();
 })();

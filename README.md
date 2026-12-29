@@ -7,7 +7,7 @@
 - **사이트 바로가기**: https://wukjjang-boop.github.io/
 - **제작**: 안전실무연구소 — https://kmong.com/@안전실무연구소
 - **입력값 처리**: 선택한 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.
-  체크리스트 체크 표시는 이 브라우저의 localStorage에만 저장됩니다.
+  선택값과 체크리스트 체크 표시는 이 브라우저의 localStorage(sdiag.inputs.v1, sdiag.checks.v1)에만 저장됩니다.
 
 ## 면책
 
