@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>산업재해 사고조사 기법 총정리 (4M·Why-Why·근본원인 분석과 보고서 작성) | 안전실무연구소</title>
+<meta name="description" content="산업안전보건법 제56조(중대재해등의 원인조사, 제56조⑤ 현장 훼손 금지), 제56조의2(재해조사보고서), 시행규칙 제72조(산업재해 기록)·제73조(산업재해조사표 1개월 이내 제출)를 원문 기준으로 정리하고, 5-Why·4M·FTA·사건수목·RCA 기법을 비교했습니다.">
+<meta name="keywords" content="산업재해 사고조사, 사고조사 기법, 4M 분석, 5-Why, Why-Why, FTA 결함수, 사건수목 분석, 근본원인 분석, 산업안전보건법 제56조, 산업재해조사표, 시행규칙 제72조, 제73조, 안전실무연구소">
+<meta name="author" content="안전실무연구소">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://wukjjang-boop.github.io/guides/accident-investigation-methods.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="안전실무연구소">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="산업재해 사고조사 기법 총정리 (4M·Why-Why·근본원인 분석과 보고서 작성)">
+<meta property="og:description" content="현장 훼손 금지(산안법 제56조⑤), 기록 4항목(시행규칙 제72조), 1개월 이내 산업재해조사표(제73조), 그리고 5-Why·4M·FTA·사건수목·RCA 비교표까지.">
+<meta property="og:url" content="https://wukjjang-boop.github.io/guides/accident-investigation-methods.html">
+<meta property="og:image" content="https://wukjjang-boop.github.io/preview_desktop.png">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:modified_time" content="2026-12-29">
+<meta property="article:section" content="법령 해설">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="산업재해 사고조사 기법 총정리 (4M·Why-Why·근본원인 분석과 보고서 작성)">
+<meta name="twitter:description" content="산안법 제56조·제56조의2·제57조와 시행규칙 제72조·제73조, 5-Why·4M·FTA·사건수목·RCA 비교표.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b2545'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V9l8-3z' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3Cpath d='M12.2 15.8l2.6 2.6 5-5' fill='none' stroke='%238fc0ff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "산업재해 사고조사 기법 총정리 (4M·Why-Why·근본원인 분석과 보고서 작성)",
+      "description": "산업안전보건법 제56조(중대재해등의 원인조사, 제56조⑤ 현장 훼손 금지), 제56조의2(재해조사보고서), 시행규칙 제72조(산업재해 기록)·제73조(산업재해조사표 1개월 이내 제출)를 원문 기준으로 정리하고, 5-Why·4M·FTA·사건수목·RCA 기법을 비교했습니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "articleSection": "법령 해설",
+      "keywords": "산업재해 사고조사, 사고조사 기법, 4M 분석, 5-Why, FTA, 사건수목, 근본원인 분석, 산업재해조사표, 시행규칙 제72조, 제73조",
+      "author": { "@type": "Organization", "name": "안전실무연구소", "url": "https://kmong.com/@안전실무연구소" },
+      "publisher": { "@type": "Organization", "name": "안전실무연구소", "url": "https://kmong.com/@안전실무연구소" },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://wukjjang-boop.github.io/guides/accident-investigation-methods.html" },
+      "image": "https://wukjjang-boop.github.io/preview_desktop.png"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "산업재해조사표는 어떤 재해를 언제까지 내나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "산업재해로 사망자가 발생하거나 3일 이상의 휴업이 필요한 부상을 입거나 질병에 걸린 사람이 발생한 경우, 해당 산업재해가 발생한 날부터 1개월 이내에 별지 제30호서식 산업재해조사표를 관할 지방고용노동관서의 장에게 제출해야 합니다(시행규칙 제73조제1항). 이때 근로자대표의 확인을 받아야 하며, 근로자대표가 없으면 재해자 본인의 확인을 받습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "3일 미만 휴업이면 기록도 하지 않아도 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 시행규칙 제72조는 산업재해가 발생한 때에 기록하도록 정하며, 제73조의 1개월 이내 보고 대상과 별개입니다. 사업장 개요 및 근로자 인적사항, 발생 일시·장소, 원인 및 과정, 재해 재발방지 계획을 기록해야 하고, 산업재해조사표 사본 또는 재해 재발방지 계획을 첨부한 요양신청서 사본을 보존하면 이를 갈음할 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "사고 현장을 빨리 정리해야 하는데 사진만 찍으면 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "사진과 함께 위치·거리·설비 상태·방호장치 상태를 글로 남기고, 증거물은 라벨을 붙여 보관하는 것이 좋습니다. 산업안전보건법 제56조제5항은 중대재해등의 발생 현장을 훼손하거나 원인조사를 방해하지 못하도록 정하고 있습니다. 불가피하게 현장을 움직였다면 그 이유와 시각을 함께 기록해야 합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "4M과 5-Why 중 무엇을 먼저 써야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "4M으로 사람·설비·환경·매체·관리 네 축에서 원인 후보를 넓게 모은 다음, 유력한 원인에 5-Why를 적용해 근본원인까지 파고드는 순서가 현장에서 쓰기 쉽습니다. 원인이 여러 요인의 조합이거나 방호가 겹쳐 있는 사고는 FTA를, 대응 절차가 제대로 작동했는지가 쟁점이면 사건수목 분석을 더하면 좋습니다." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://wukjjang-boop.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "법령 해설", "item": "https://wukjjang-boop.github.io/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "산업재해 사고조사 기법 총정리", "item": "https://wukjjang-boop.github.io/guides/accident-investigation-methods.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="guides.css">
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="안전실무연구소 자가진단기 홈으로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6v5.6c0 4.5-3 8-7 9.3-4-1.3-7-4.8-7-9.3V5.6L12 3z"/><path d="M8.8 12.2l2.3 2.3 4.3-4.4"/></svg>
+      </span>
+      <span class="brand-text"><strong>안전실무연구소</strong><small>산업안전 실무 도구</small></span>
+    </a>
+    <nav class="header-nav" aria-label="주요 메뉴">
+      <a href="../index.html">자가진단기</a>
+      <a href="index.html" aria-current="page">법령 해설</a>
+      <a href="https://kmong.com/@안전실무연구소" class="nav-cta" target="_blank" rel="noopener noreferrer">실무 키트</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="hero-badge"><span class="dot" aria-hidden="true"></span>법령 해설 · 사고조사 · 2026.12.29 기준</p>
+    <h1>산업재해 사고조사 기법 총정리<br><span>4M·Why-Why·근본원인 분석과 보고서 작성</span></h1>
+    <p class="hero-lead">현장 보존에서 재발방지 보고서까지, 법이 요구하는 기록·보고와 공개된 표준 기법 5가지를 나란히 정리했습니다. 특정 회사의 사례 없이 공개 법령과 공단 기술지원규정만 다룹니다.</p>
+    <p class="hero-meta"><span>작성·최종 확인 2026-12-29</span><span>읽는 시간 약 7분</span><span>근거: 산안법 §56·§56조의2·§57, 시행규칙 §72·§73</span></p>
+  </div>
+</section>
+
+<main class="doc">
+  <article class="doc-card">
+
+    <div class="doc-top">
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> 법령 해설 목록</a>
+      <p class="doc-meta">작성일 <b>2026-12-29</b> · 운영: 안전실무연구소</p>
+    </div>
+
+    <p class="lead">사고조사는 책임을 묻는 절차가 아니라 같은 사고가 다시 일어나지 않게 하는 절차입니다. 법은 원인조사·기록·보고의 틀을, 공단 규정은 그 안에서 쓸 기법을 제시합니다.</p>
+
+    <div class="callout" role="note">
+      <span class="mark" aria-hidden="true">!</span>
+      <div>
+        <b>핵심 3가지</b>
+        <ul>
+          <li><b>현장 훼손 금지</b> — 누구든지 중대재해등의 발생 현장을 훼손하거나 원인조사를 방해하면 안 됩니다(산안법 §56⑤).</li>
+          <li><b>기록·보고</b> — 산업재해가 발생하면 시행규칙 §72의 4가지를 기록하고, 사망·3일 이상 휴업은 1개월 이내 산업재해조사표(§73①).</li>
+          <li><b>기법</b> — 5-Why·4M·FTA(C-C-39-2026)·사건수목(C-C-42-2026)·RCA(P-151-2016). 목적에 맞게 조합합니다.</li>
+        </ul>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="목차">
+      <a href="#s1">1. 법이 요구하는 사고조사 — 원인조사와 현장 보존</a>
+      <a href="#s2">2. 시행규칙 제72조 기록과 제73조 산업재해조사표</a>
+      <a href="#s3">3. 조사 순서 6단계</a>
+      <a href="#s4">4. 대표 기법 비교 — 5-Why·4M·FTA·사건수목·RCA</a>
+      <a href="#s5">5. 사고조사 보고서 구성</a>
+      <a href="#s6">6. 자주 묻는 질문</a>
+    </nav>
+
+    <h2 id="s1"><span class="num">1</span>법이 요구하는 사고조사 — 원인조사와 현장 보존</h2>
+    <p>산업안전보건법 제56조(중대재해등의 원인조사 등)는 고용노동부장관이 중대재해와 화재·폭발·붕괴 등 일정한 산업재해(중대재해등)가 발생하면 원인 규명과 예방대책 수립을 위해 원인을 조사할 수 있다고 정합니다(①). 공단이나 관계전문가에게 별도 조사를 맡길 수 있고(②), 이들은 사업장 출입·면담·자료 제출 요청을 할 수 있습니다(③).</p>
+    <p>2026년 2월 19일 개정으로 재해조사보고서 작성·공개 조문(제56조의2)이 신설됐습니다. 보고서에는 사업장 개요, 재해 경위, 원인, 동종·유사 재해 예방 권고사항이 들어가며(시행규칙 제71조의2①), 공소 제기 후 공개됩니다(법 §56조의2②).</p>
+    <p>특히 제56조제5항은 <b>누구든지 중대재해등의 발생 현장을 훼손하거나 원인조사를 방해해서는 아니 된다</b>고 정합니다. 구조·구급이 끝나면 사진과 위치 기록을 먼저 남기고, 필요 이상으로 손대지 않는 것이 원칙입니다.</p>
+
+    <h2 id="s2"><span class="num amber">2</span>시행규칙 제72조 기록과 제73조 산업재해조사표</h2>
+    <p>산업재해가 발생하면 발생 사실을 은폐해서는 안 되고(제57조①), 원인 등을 기록·보존하고(②) 일정한 재해는 보고(③)해야 합니다. 세부가 시행규칙 제72조·제73조입니다.</p>
+    <div class="table-wrap">
+      <table class="summary" aria-label="산업재해 기록과 보고 의무">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">내용</th><th scope="col">근거</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>기록 항목</b></td><td>① 사업장의 개요 및 근로자의 인적사항 ② 재해 발생의 일시 및 장소 ③ 재해 발생의 원인 및 과정 ④ 재해 재발방지 계획</td><td>시행규칙 §72</td></tr>
+          <tr><td><b>기록 갈음</b></td><td>산업재해조사표 사본 보존, 또는 요양신청서 사본에 재발방지 계획을 첨부해 보존한 경우 기록 생략</td><td>§72 단서</td></tr>
+          <tr><td><b>보고 대상</b></td><td>사망자, 3일 이상의 휴업이 필요한 부상자·질병자</td><td>§73①</td></tr>
+          <tr><td><b>기한·방법</b></td><td>발생일부터 1개월 이내, 별지 제30호서식 산업재해조사표를 관할 지방고용노동관서의 장에게 제출</td><td>§73①</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>기록 대상은 제73조 보고 대상보다 넓습니다. 3일 미만 휴업이거나 보고 대상이 아닌 산업재해도 ‘산업재해가 발생한 때’에는 제72조의 기록 항목을 남겨야 합니다. 산업재해조사표에는 근로자대표의 확인을 받고 이견이 있으면 첨부해야 하며(제73조③), 중대재해는 알게 된 즉시 전화·팩스 등으로 보고합니다(제67조). 아차사고는 법정 기록 대상은 아니지만, 고시 제2026-73호 제10조제3항에 따라 위험성평가 대상에 포함합니다.</p>
+
+    <h2 id="s3"><span class="num amber">3</span>조사 순서 6단계</h2>
+    <ul class="checklist">
+      <li><b>1단계 — 초동 조치와 현장 보존</b> 즉시 작업 중지·대피(산안법 §54①), 현장 훼손 금지(§56⑤), 현장 전경·작업점·설비 상태 촬영.</li>
+      <li><b>2단계 — 사실 수집</b> 목격자 진술과 작업일지, 점검기록, 작업허가서, 교육일지, 정비이력을 확보합니다.</li>
+      <li><b>3단계 — 경위 재구성</b> 누가·무엇을·언제·어디서·왜·어떻게(5W1H)로 시간 순서를 정리합니다.</li>
+      <li><b>4단계 — 원인 분석</b> 4M으로 원인 후보를 넓히고 5-Why로 파고들며, 필요하면 FTA·사건수목으로 조합과 결과를 봅니다.</li>
+      <li><b>5단계 — 근본원인과 재발방지 대책</b> 사람의 실수에서 멈추지 않고 관리체계의 원인을 찾아 제거·대체 → 공학적 → 관리적 → 보호구 순으로 대책을 세웁니다.</li>
+      <li><b>6단계 — 보고·기록·공유</b> 1개월 이내 산업재해조사표, 재해 재발방지 계획, 개선대책의 담당·기한·이행 확인을 남깁니다.</li>
+    </ul>
+
+
+    <h2 id="s4"><span class="num amber">4</span>대표 기법 비교 — 5-Why·4M·FTA·사건수목·RCA</h2>
+    <div class="table-wrap">
+      <table class="summary" aria-label="사고조사 기법 비교">
+        <thead>
+          <tr><th scope="col">기법</th><th scope="col">하는 일</th><th scope="col">강점</th><th scope="col">한계</th><th scope="col">잘 맞는 사고</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>5-Why</b><br>(Why-Why)</td><td>‘왜’를 반복해 원인 사슬을 거슬러 올라감</td><td>빠름, 현장 적용 쉬움</td><td>한 갈래로 좁아지기 쉬움, 주관 개입</td><td>단일·반복 재해</td></tr>
+          <tr><td><b>4M</b></td><td>사람·설비·환경·매체·관리 네 축으로 원인 분류</td><td>빠진 원인을 줄이고 특성요인도로 정리</td><td>우선순위 판단은 별도</td><td>조사 초기 원인 발산</td></tr>
+          <tr><td><b>FTA</b><br>(결함수 분석)</td><td>정상사상에서 원인을 논리게이트로 전개, 최소 컷세트로 정리</td><td>원인 조합과 방호 실패를 드러냄</td><td>전문성·자료가 필요</td><td>고위험 설비, 복합 원인</td></tr>
+          <tr><td><b>사건수목</b><br>(ETA)</td><td>초기사상에서 성공·실패 분기로 결과 시나리오를 그림</td><td>대응·방벽의 작동 여부 평가</td><td>자료 없으면 정성적으로만</td><td>비상조치·대응 절차 평가</td></tr>
+          <tr><td><b>RCA</b><br>(근본원인 분석)</td><td>정해진 절차로 근본 원인을 규명하는 방법론</td><td>사람이 아닌 관리체계 원인까지 추적</td><td>시간과 훈련이 필요</td><td>중대재해·반복 재해</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">FTA는 C-C-39-2026, ETA는 C-C-42-2026, RCA는 P-151-2016(공단 규정)을 참고했습니다. 공단 규정은 법적 구속력이 없는 기술 권고입니다.</p>
+
+    <h2 id="s5"><span class="num amber">5</span>사고조사 보고서 구성</h2>
+    <p>시행규칙 제71조의2제1항은 재해조사보고서에 ① 재해발생 사업장의 개요, ② 재해의 경위, ③ 재해발생의 원인, ④ 동종·유사 재해의 예방을 위한 권고사항을 담도록 정합니다.</p>
+    <p>사내 보고서에는 조사팀 구성·기간, 현장 사진, 목격자 진술 요지, 증거 목록, 개선대책의 담당과 기한, 이행 확인 방법을 더하면 좋습니다. 재발방지 계획은 “교육을 강화한다”보다 설비를 바꾸는지, 절차서 몇 쪽을 고치는지, 언제까지 누가 확인하는지까지 적어야 제72조제4호의 계획으로서 힘이 있습니다.</p>
+
+    <h2 id="s6"><span class="num amber">6</span>자주 묻는 질문</h2>
+    <div class="faq-inline">
+      <details>
+        <summary>산업재해조사표는 어떤 재해를 언제까지 내나요?</summary>
+        <p>사망자, 3일 이상 휴업이 필요한 부상·질병이 발생하면 발생일부터 1개월 이내에 별지 제30호서식으로 관할 지방고용노동관서의 장에게 제출합니다(시행규칙 §73①). 근로자대표의 확인을 받습니다(③).</p>
+      </details>
+      <details>
+        <summary>3일 미만 휴업이면 기록도 안 해도 되나요?</summary>
+        <p>아닙니다. 제72조는 산업재해가 발생한 때에 기록하도록 정하며, 제73조 보고 대상과 별개입니다. 산업재해조사표 사본이나 재발방지 계획을 첨부한 요양신청서 사본으로 갈음할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>사고 현장을 빨리 정리해야 하는데 사진만 찍으면 되나요?</summary>
+        <p>사진과 함께 위치·거리·설비·방호장치 상태를 글로 남기고, 증거물은 라벨을 붙여 보관하세요. 법 §56⑤는 현장 훼손과 원인조사 방해를 금지합니다. 현장을 움직였다면 이유와 시각을 기록해야 합니다.</p>
+      </details>
+      <details>
+        <summary>4M과 5-Why 중 무엇을 먼저 써야 하나요?</summary>
+        <p>4M으로 원인 후보를 넓게 모은 다음 유력한 원인에 5-Why를 적용하는 순서가 쓰기 쉽습니다. 원인이 겹치면 FTA를, 대응 절차가 쟁점이면 사건수목을 더하세요.</p>
+      </details>
+    </div>
+
+    <div class="cta-box">
+      <p class="cta-kicker">NEXT STEP</p>
+      <h2>사고조사표와 재발방지 계획, 우리 사업장 기준으로</h2>
+      <p class="cta-sub">상시 근로자 수·업종·도급·고위험 작업·위험성평가 실시 여부 5가지만 선택하면 핵심 의무와 필요 서류를 무료로 정리해 드립니다.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="../index.html">무료 자가진단기 시작 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-amber" href="https://kmong.com/@안전실무연구소" target="_blank" rel="noopener noreferrer">실무 키트 보기 <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="cta-note">크몽 ‘안전실무연구소’에서 2027 개정 위험성평가·중처법 반기점검 통합 키트와 고위험 작업허가·TBM 자동화 키트를 안내하고 있습니다. 유료 상품은 크몽 결제 절차를 따릅니다.</p>
+    </div>
+
+    <p class="source-note"><b>함께 읽기</b> · <a href="serious-accident-response-procedure.html">중대재해 발생 시 조치 절차 총정리</a> · <a href="risk-assessment-penalty-2027.html">2027 개정 위험성평가 과태료·3년 보존 총정리</a> · <a href="workplace-rescue-preparedness.html">사업장 구조활동·응급대응 준비 기준</a></p>
+
+    <div class="disclaimer" role="note">
+      <b>면책 고지</b> — 이 글은 2026년 12월 29일 기준 국가법령정보센터에 게시된 산업안전보건법(법률 제21534호, 2026.4.7. 타법개정, 시행 2026.12.8.) 제54조·제56조·제56조의2·제57조, 같은 법 시행규칙(고용노동부령 제490호, 2026.12.8. 타법개정) 제67조·제71조·제71조의2·제72조·제73조, 한국산업안전보건공단 기술지원규정 C-C-39-2026·C-C-42-2026과 기술지침 P-151-2016을 바탕으로 작성한 실무 참고 자료이며, <b>법률 자문이나 공식 행정 판단이 아닙니다.</b> 법령 개정과 사업장별 조건에 따라 실제 의무는 달라질 수 있으므로, 최종 판단과 이행 책임은 사업주 및 관할 고용노동관서에 있습니다.
+    </div>
+
+    <div class="doc-bottom">
+      <p>법령 해설 · 작성 2026-12-29 · 안전실무연구소</p>
+      <a class="btn-home" href="index.html"><span aria-hidden="true">←</span> 법령 해설 목록으로</a>
+    </div>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <strong>안전실무연구소</strong>
+        <p>산업안전 실무 서식·자동화 도구를 만드는 크몽 판매자입니다.</p>
+      </div>
+      <a class="footer-link" href="https://kmong.com/@안전실무연구소" target="_blank" rel="noopener noreferrer">크몽 프로필 @안전실무연구소 <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="footer-policy">
+      <p><b>면책 고지</b>본 사이트의 법령 해설과 진단은 공개 법령 기반 참고용 정보이며 법률 자문·공식 행정 판단이 아닙니다. 최종 판단과 이행 책임은 사업주 및 관할 기관에 있습니다.</p>
+      <p><b>법령 기준</b>산업안전보건법 제56조·제56조의2·제57조, 같은 법 시행규칙 제71조·제71조의2·제72조·제73조, 한국산업안전보건공단 C-C-39-2026·C-C-42-2026·P-151-2016. 최종 확인 2026.12.29.</p>
+    </div>
+    <p class="footer-copy">© 2026 안전실무연구소. 본 페이지의 내용은 개정 법령에 따라 바뀔 수 있습니다. · <a href="../index.html">자가진단기</a> · <a href="index.html">법령 해설</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="#top">맨 위로</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
