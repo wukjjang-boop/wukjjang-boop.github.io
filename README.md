@@ -18,7 +18,9 @@
 ## 구성
 
 - `index.html` — 자가진단기 본체 (단일 파일, 외부 의존성 없음)
-- `guides/index.html` — 법령 해설 목록 (총 8편)
+- `guides/index.html` — 법령 해설 목록 (총 10편)
+- `guides/fall-prevention-guardrail-harness.html` — 추락 방지·안전난간·안전대 설치 기준 총정리 (사망사고 1위 예방)
+- `guides/contractor-subcontractor-safety-duties.html` — 도급인·수급인 안전보건 의무와 합동점검 총정리 (산안법 §63·§64)
 - `guides/fire-watch-hot-work-rules.html` — 화기작업 화재감시자 배치 기준과 잔불 감시 체크리스트
 - `guides/tbm-daily-log-guide.html` — TBM 일지 작성법과 2025~2026 개정 필수 항목
 - `guides/accident-investigation-methods.html` — 산업재해 사고조사 기법 총정리 (4M·Why-Why·근본원인 분석)
@@ -29,6 +31,6 @@
 - `guides/confined-space-gas-record-2025.html` — 밀폐공간 가스농도 측정 기록 3년 보존 기준
 - `guides/guides.css` — 법령 해설 공통 스타일
 - `privacy.html` — 개인정보처리방침 및 이용·면책 안내
-- `robots.txt` / `sitemap.xml` — 검색엔진 수집 안내 (sitemap 11개 URL)
+- `robots.txt` / `sitemap.xml` — 검색엔진 수집 안내 (sitemap 13개 URL)
 - `googlea6a4a4419b789079.html` — Google Search Console 소유확인 파일
 - `preview_desktop.png` — 공유(Open Graph) 대표 이미지
