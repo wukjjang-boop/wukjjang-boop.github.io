@@ -18,4 +18,6 @@
 ## 구성
 
 - `index.html` — 자가진단기 본체 (단일 파일, 외부 의존성 없음)
+- `privacy.html` — 개인정보처리방침 및 이용·면책 안내
+- `robots.txt` / `sitemap.xml` — 검색엔진 수집 안내
 - `preview_desktop.png` — 공유(Open Graph) 대표 이미지
