@@ -204,3 +204,9 @@ a{color:var(--blue-600)}
   html{scroll-behavior:auto}
   .guide-card{transition:none}
 }
+
+/* CTA 박스 내부 문단은 남색 배경용 밝은 색을 유지한다 (.doc-card p 규칙보다 우선) */
+.doc-card .cta-box .cta-kicker{color:#8fc0ff}
+.doc-card .cta-box h2{color:#fff}
+.doc-card .cta-box .cta-sub{color:rgba(222,236,255,.85)}
+.doc-card .cta-box .cta-note{color:rgba(210,228,255,.68)}
