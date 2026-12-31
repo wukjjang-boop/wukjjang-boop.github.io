@@ -609,7 +609,7 @@ button{font-family:inherit}
       <li>입력값 서버 전송 없음</li>
       <li>입력값·체크 자동 저장</li>
     </ul>
-    <p class="hero-actions"><a class="hero-guides-link" href="#guides-preview">과태료·중처법·기법 해설 12편 <span aria-hidden="true">↓</span></a></p>
+    <p class="hero-actions"><a class="hero-guides-link" href="#guides-preview">과태료·중처법·수칙 운영 해설 13편 <span aria-hidden="true">↓</span></a></p>
 
     <!-- ===== 처음 방문자 인라인 3단계 이용 가이드 ===== -->
     <section class="guide-strip no-print" aria-labelledby="guideStripTitle">
@@ -639,7 +639,7 @@ button{font-family:inherit}
           <a class="gs-step" href="#guides-preview">
             <span class="gs-num">STEP 3</span>
             <span class="gs-step-title">해설·결과 저장</span>
-            <span class="gs-step-desc">법령 해설 12편 확인 + 복사·인쇄/PDF 저장</span>
+            <span class="gs-step-desc">법령 해설 13편 확인 + 복사·인쇄/PDF 저장</span>
           </a>
         </li>
       </ol>
@@ -917,19 +917,20 @@ button{font-family:inherit}
 <!-- ===================== 법령 해설 미리보기 ===================== -->
 <section class="guides-preview no-print" id="guides-preview" aria-labelledby="guidesPreviewTitle">
   <div class="gp-inner">
-    <p class="gp-kicker">FIELD GUIDE · 법령 해설 12편</p>
+    <p class="gp-kicker">FIELD GUIDE · 법령 해설 13편</p>
     <h2 id="guidesPreviewTitle">현장에서 바로 찾는 법령 해설</h2>
-    <p class="gp-lead">법령 해설 12편을 제목과 핵심 수치만 먼저 모았습니다. 카드를 누르면 조문 근거와 체크리스트가 있는 전문으로 이동합니다.</p>
+    <p class="gp-lead">법령 해설 13편을 제목과 핵심 수치만 먼저 모았습니다. 카드를 누르면 조문 근거와 체크리스트가 있는 전문으로 이동합니다.</p>
     <div class="gp-filter">
       <div class="gp-chips" id="guideChips" role="group" aria-label="법령 해설 카테고리 필터">
-        <button type="button" class="gp-chip is-active" data-filter="all" aria-pressed="true">전체 (12)</button>
+        <button type="button" class="gp-chip is-active" data-filter="all" aria-pressed="true">전체 (13)</button>
         <button type="button" class="gp-chip" data-filter="sapa" aria-pressed="false">중처법·재해대응</button>
         <button type="button" class="gp-chip" data-filter="ra" aria-pressed="false">위험성평가</button>
         <button type="button" class="gp-chip" data-filter="permit" aria-pressed="false">작업허가·TBM</button>
         <button type="button" class="gp-chip" data-filter="rescue" aria-pressed="false">추락·도급·구조</button>
         <button type="button" class="gp-chip" data-filter="method" aria-pressed="false">안전 기법 (2)</button>
+        <button type="button" class="gp-chip" data-filter="rules" aria-pressed="false">안전수칙 (1)</button>
       </div>
-      <p class="gp-count" id="guideCount" role="status" aria-live="polite">전체 · 12편 표시 중</p>
+      <p class="gp-count" id="guideCount" role="status" aria-live="polite">전체 · 13편 표시 중</p>
     </div>
     <div class="gp-grid">
       <a class="gp-card" data-cat="rescue" href="guides/fall-prevention-guardrail-harness.html">
@@ -1014,6 +1015,13 @@ button{font-family:inherit}
         <h3>작업·행동 안전 기법 총정리 (JSA 작업안전분석·KYT 위험예지훈련·Bow-Tie·BBS)</h3>
         <p class="gp-hook"><b>JSA</b> 작업단계 분해, <b>KYT 4라운드</b>와 작업 전 안전점검회의(TBM), <b>Bow-Tie</b> 사상·방벽, <b>BBS</b> 행동 관찰·피드백 비교표.</p>
         <span class="gp-tags"><span>#JSA</span><span>#KYT</span><span>#Bow-Tie</span><span>#BBS</span></span>
+        <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="gp-card" data-cat="rules" href="guides/safety-rules-management-guide.html">
+        <span class="gp-badge">안전수칙 운영</span>
+        <h3>사업장 안전수칙 운영 가이드 (핵심·중대성 수칙 vs 일반 수칙 제정·전파·위반 관리)</h3>
+        <p class="gp-hook"><b>핵심·중대성 수칙 vs 일반 수칙</b> 2단 구조와 제정·게시·교육·위반 관리. 시행규칙 별표 3이 담는 사항, 위원회 심의·의결, <b>시정 → 재교육 → 인사조치</b> 순서.</p>
+        <span class="gp-tags"><span>#안전수칙</span><span>#안전보건관리규정</span><span>#위반 관리</span></span>
         <span class="gp-more">자세히 읽기 <span aria-hidden="true">→</span></span>
       </a>
     </div>
@@ -1776,7 +1784,7 @@ button{font-family:inherit}
     if (!chips.length) return;
     var cards = $all('#guides-preview .gp-card');
     var count = $('#guideCount');
-    var CAT_LABEL = { all: '전체', sapa: '중처법·재해대응', ra: '위험성평가', permit: '작업허가·TBM', rescue: '추락·도급·구조', method: '안전 기법' };
+    var CAT_LABEL = { all: '전체', sapa: '중처법·재해대응', ra: '위험성평가', permit: '작업허가·TBM', rescue: '추락·도급·구조', method: '안전 기법', rules: '안전수칙' };
     function apply(key) {
       var shown = 0;
       chips.forEach(function (c) {
@@ -1817,8 +1825,8 @@ button{font-family:inherit}
     },
     {
       scroll: '#guides-preview', target: '.gp-inner',
-      badge: '3 / 3', title: '법령 해설 12편·인쇄/저장',
-      body: '조문 근거가 담긴 법령 해설 12편을 확인하고, 결과는 요약 복사나 인쇄·PDF 저장으로 남기세요.',
+      badge: '3 / 3', title: '법령 해설 13편·인쇄/저장',
+      body: '조문 근거가 담긴 법령 해설 13편을 확인하고, 결과는 요약 복사나 인쇄·PDF 저장으로 남기세요.',
       next: '진단 시작하기'
     }
   ];
